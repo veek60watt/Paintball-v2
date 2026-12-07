@@ -1,0 +1,6 @@
+[preload] Lombard Street, San Francisco, CA: 7478 elements, 476 buildings from maps.mail.ru
+total 692
+drwxr-xr-x 2 runner runner   4096 Dec  7 22:51 .
+drwxr-xr-x 9 runner runner   4096 Dec  7 22:51 ..
+-rw-r--r-- 1 runner runner  38134 Dec  7 22:51 fallback_osm.json
+-rw-r--r-- 1 runner runner 657669 Dec  7 22:51 preload_osm.json
